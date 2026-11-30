@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+out/
+output/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# .claude 内部产物
+.claude/**/__pycache__/
+.venv-publish/
+
+# MyGo desktop build outputs
+/desktop/resources/
+/desktop/web/node_modules/
+/desktop/web/src/mygo.ts

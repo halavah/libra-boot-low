@@ -1,0 +1,14 @@
+{
+  "name": "Libra Boot Low",
+  "slug": "libra-boot-low-desktop",
+  "identifier": "com.halavah.libra-boot-low",
+  "version": "1.3.2",
+  "license": "MIT",
+  "buildCommand": "npm --prefix web run build",
+  "frontendDist": "web/dist",
+  "bindings": "web/src/mygo.ts",
+  "out": "dist",
+  "linux": {
+    "formats": ["deb"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "libra-boot-low-desktop",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "vite build" },
+  "dependencies": { "mygo-runtime": "0.10.0", "vue": "3.5.13" },
+  "devDependencies": { "@vitejs/plugin-vue": "5.2.3", "vite": "6.4.6" }
+}
