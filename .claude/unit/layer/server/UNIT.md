@@ -10,8 +10,8 @@ server/
 ├── 02-sql-scripts/    SQL 执行脚本（run_mock.* / run_redis.*）
 ├── 03-http/           HTTP 测试文件（*.http，REST Client 格式）
 ├── 03-http-scripts/   HTTP 测试脚本（test_mock.* / gen_mock.*）
-├── 04-web-ht-scripts/ H5 页面测试（Playwright + .env）
-├── 04-web-pc-scripts/ PC 页面测试（Playwright + .env）
+├── 04-web-ht-play-scripts/ H5 页面测试（Playwright + .env）
+├── 04-web-pc-play-scripts/ PC 页面测试（Playwright + .env）
 ├── 05-exec/           SQL 执行区（exec/临时 / struc/表结构 / test/测试数据）
 ├── 05-jmeter/         压力测试（references/参考文档 / script/K6脚本）
 ├── 05-page/           页面手册/操作文档/截图
